@@ -167,6 +167,8 @@ $env:ELECTRON_RUN_AS_NODE = '1'
 
 DSH 和 npm 要求 SemVer 格式的版本号，因此包版本为 `0.1.0`，而 README 和 GitHub Release 使用 **V0.1**。
 
+发布说明见 [CHANGELOG.md](CHANGELOG.md)。
+
 ## 许可证
 
 [MIT](LICENSE) © 2026 LittleGoodLuck。

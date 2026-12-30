@@ -167,6 +167,8 @@ $env:ELECTRON_RUN_AS_NODE = '1'
 
 DSH and npm require SemVer-compatible versions, so the package version is `0.1.0` while the README and GitHub Release use **V0.1**.
 
+See [CHANGELOG.md](CHANGELOG.md) for release notes.
+
 ## License
 
 [MIT](LICENSE) © 2026 LittleGoodLuck.
