@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="gpl-ring" x1="5" y1="5" x2="31" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3479c8"/>
+      <stop offset="1" stop-color="#1d9a8a"/>
+    </linearGradient>
+  </defs>
+  <path d="M30.2 22.1A13 13 0 1 1 23.8 6.5" stroke="url(#gpl-ring)" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M6.8 18h5.7l2.8-6.6 4.1 13 2.8-6.4h6.2" stroke="#1f9b8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="30.2" cy="22.1" r="1.9" fill="#3479c8"/>
+</svg>

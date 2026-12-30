@@ -1,0 +1,68 @@
+{
+  "name": "dsh-gamepp-lite",
+  "version": "0.1.0",
+  "description": "A local, read-only DeepSeek Harness plugin for reviewing GamePP Lite performance records with interactive trends, process snapshots, and PC optimization advice.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "author": "LittleGoodLuck",
+  "license": "MIT",
+  "homepage": "https://github.com/littleGoodLuck/dsh-gamepp-lite#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/littleGoodLuck/dsh-gamepp-lite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/littleGoodLuck/dsh-gamepp-lite/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "gamepp",
+    "gamepp-lite",
+    "gaming",
+    "fps",
+    "performance",
+    "pc-optimization"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/engine.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "docs",
+    "screenshots.json"
+  ],
+  "engines": {
+    "node": ">=24.0.0",
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

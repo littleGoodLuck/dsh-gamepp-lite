@@ -1,0 +1,9 @@
+# The bundle layer inserts one Host row with the Client half declared in
+# package.json. dataDir is intentionally empty by default so the plugin uses
+# %LOCALAPPDATA%\GamePPLite\common\Data; a custom folder can be saved from
+# the panel's "数据源与设置" page and lands in the user's profile patch.
+- insert:
+    - id: gamepp-lite
+      name: dsh-gamepp-lite
+      config:
+        dataDir: ''

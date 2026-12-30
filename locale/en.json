@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Performance archive · GamePP Lite",
+    "description": "Open Performance archive in DSH's left sidebar to read GamePP Lite's local statistics: FPS, 1% Low, temperatures, load, per-sample trends and process snapshots, plus PC optimization advice aggregated across sessions. Scans %LOCALAPPDATA%\\GamePPLite\\common\\Data by default; the folder field starts empty and a custom folder can be chosen or typed under Data source & settings. Duplicate, empty, incompatible and corrupt databases are handled explicitly. “Analyze this session in a new chat” and “Generate an overall plan in a new chat” create a new DSH conversation, send a curated performance summary there and open it, leaving the current conversation untouched; local rule-based advice never changes system settings automatically."
+  }
+}
